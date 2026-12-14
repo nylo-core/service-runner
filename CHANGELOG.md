@@ -1,3 +1,11 @@
+## [1.0.3] - 2026-12-14
+
+### Fixed
+- Example now imports `package:material_ui/material_ui.dart` instead of the deprecated `package:flutter/material.dart` (deprecated after Flutter 3.47), and `material_ui` is added as a dev dependency
+
+### Changed
+- Bumped `actions/checkout` from v3 to v5 in the publish workflow
+
 ## [1.0.2] - 2026-09-12
 
 ### Changed

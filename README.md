@@ -15,7 +15,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  service_runner: ^1.0.2
+  service_runner: ^1.0.3
 ```
 
 ## Quick Start
